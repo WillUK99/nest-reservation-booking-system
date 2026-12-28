@@ -1,0 +1,1 @@
+[ ] read/write errors being logged from database module -> move to service levle instead
