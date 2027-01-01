@@ -24,7 +24,7 @@ export class ReservationsService {
   }
 
   update(_id: string, updateReservationDto: UpdateReservationDto) {
-    return this.reservationsRepository.findOneAndUpdate({ _id }, { $set: updateReservationDto });
+    return this.reservationsRepository.findOneAndUpdate({ _id }, updateReservationDto);
   }
 
   remove(_id: string) {
