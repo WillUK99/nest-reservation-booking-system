@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { MongooseModule } from '@nestjs/mongoose';
+import { ModelDefinition, MongooseModule } from '@nestjs/mongoose';
 import { ConfigService } from '@nestjs/config';
 
 @Module({
@@ -10,4 +10,8 @@ import { ConfigService } from '@nestjs/config';
         inject: [ConfigService],
     })],
 })
-export class DatabaseModule { }
+export class DatabaseModule {
+    static forFeature(models: ModelDefinition[]) {
+        return MongooseModule.forFeature(models);
+    }
+}

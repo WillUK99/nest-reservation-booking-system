@@ -9,5 +9,5 @@ export abstract class AbstractDocument {
         type: SchemaTypes.ObjectId,
         auto: true,
     })
-    _id: Types.ObjectId;
+    _id!: Types.ObjectId;
 }
