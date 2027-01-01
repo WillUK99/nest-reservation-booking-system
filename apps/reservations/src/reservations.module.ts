@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+import { ReservationsController } from './reservations.controller';
+import { ReservationsService } from './reservations.service';
 import { DatabaseModule } from '@app/common';
 import { ConfigModule } from '@nestjs/config';
 import * as Joi from 'joi';
@@ -12,7 +12,7 @@ import * as Joi from 'joi';
       MONGODB_URI: Joi.string().required(),
     }),
   })],
-  controllers: [AppController],
-  providers: [AppService],
+  controllers: [ReservationsController],
+  providers: [ReservationsService],
 })
-export class AppModule { }
+export class ReservationsModule { }
